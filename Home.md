@@ -1,4 +1,4 @@
 Welcome to the KeengDomDom wiki!
 
-[[Game Wiki]]
-[[Development]]
+* [[Game Wiki]]
+* [[Development]]
