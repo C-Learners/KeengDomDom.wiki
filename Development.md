@@ -23,5 +23,5 @@ You can instead propose a new feature for the current version.
 
 **Versions**
 Each version has its own folder.
-Inside the folder, there is the main.c, the description txt file, and when the version is finished, a pdf presentation.
+Inside the folder, there is the main.c, the description txt file (with the roadmap), and when the version is finished, a pdf presentation.
 Map files are the same for each version (as long as the default map size remains the same)
