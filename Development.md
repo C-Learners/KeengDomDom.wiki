@@ -3,7 +3,6 @@ Just use your favourite IDE for C development.
 The compiler used is the GNU GCC Compiler.
 
 **Conventions**
-- The whole program must be written in the main.c. Do not create other sources
 - #defines are in upper-case (like THISISAVALUE)
 - variables and structures in lower-case (divide words with upper-case initials, like thisIsAVariable)
 - Fuctions are like variables, but with the first word in upper-case (like ThisIsAFunction)
@@ -22,5 +21,4 @@ You can instead propose a new feature for the current version.
 
 **Versions**
 Each version has its own folder.
-Inside the folder, there is the main.c, the description txt file (with the roadmap), and when the version is finished, a pdf presentation.
-Map files are the same for each version (as long as the default map size remains the same)
+Inside the folder are the source, the description txt file (with the roadmap), and when the version is finished, a pdf presentation.
