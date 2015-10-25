@@ -1,7 +1,6 @@
 **Compiling**
 Just use your favourite IDE for C development.
 The compiler used is the GNU GCC Compiler.
-The only file to share is the main.c
 
 **Conventions**
 - The whole program must be written in the main.c. Do not create other sources
